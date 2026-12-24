@@ -1,0 +1,15 @@
+# CENG599 Q2 - BreastMNIST: CNN vs. Flattened-Image MLP
+# Original environment: Python 3.13.11, Windows, CPU (4 threads)
+# Install: python -m pip install -r requirements.txt
+# Versions pinned where recorded in the notebook's execution output.
+
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+torch==2.13.0+cpu
+numpy==2.4.6
+pandas==2.3.3
+scikit-learn==1.8.0
+matplotlib
+ipython
+ipykernel
+jupyter

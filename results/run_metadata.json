@@ -1,0 +1,47 @@
+{
+  "question": "CENG 599 Q2 - CNN vs flattened-image MLP on BreastMNIST",
+  "dataset": {
+    "file": "breastmnist.npz",
+    "md5": "750601b1f35ba3300ea97c75c52ff8f6",
+    "md5_matches_official": true,
+    "splits": {
+      "train": 546,
+      "val": 78,
+      "test": 156
+    },
+    "label_mapping": {
+      "0": "malignant",
+      "1": "normal/benign"
+    }
+  },
+  "config": {
+    "seeds": [
+      42,
+      7,
+      2026
+    ],
+    "primary_seed": 42,
+    "max_epochs": 40,
+    "patience": 10,
+    "batch_size": 32,
+    "eval_batch_size": 64,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "dropout": 0.3,
+    "normalization": {
+      "train_mean": 0.3275805115699768,
+      "train_std": 0.20573017001152039
+    }
+  },
+  "environment": {
+    "python": "3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:21:58) [MSC v.1929 64 bit (AMD64)]",
+    "torch": "2.13.0+cpu",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "sklearn": "1.8.0",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "processor": "Intel64 Family 6 Model 126 Stepping 5, GenuineIntel",
+    "device": "cpu",
+    "threads": 4
+  }
+}
